@@ -21,7 +21,7 @@ _This is so that each time you login to your computer, this will be running alre
 
 Opens a new tab each time.  That's okay for me.  When there's too many tabs, I just right-click on a tab and press "Close other tabs" / "Close tabs to the right".
 
-I used Chrome as my internet browser.  Alt+D is the keyboard shortcut that move focus to the address bar (for quick search on existing tab), so Alt+C seemed to make most sense (; relates to Ctrl+C as well as Alt+C will also copy whatever text is highlighted to clipboard).
+I use Chrome as my internet browser.  Alt+D is the keyboard shortcut that move focus to the address bar (for quick search on existing tab), so Alt+C seemed to make most sense (; relates to Ctrl+C as well as Alt+C will also copy whatever text is highlighted to clipboard).
 
 **Troubleshoot**
 * Some documents or webpages prevent you from copying.  i.e. if you cannot Ctrl+C/Ctrl+V some text from a PDF doc or webpage, then Alt+C won't work as well.
