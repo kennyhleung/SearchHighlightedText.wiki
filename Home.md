@@ -10,7 +10,7 @@ So now the steps are: 1) highlight text, 2) Alt+C.
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
 
-2) Move the file from your downloaded location to C:\Users\{your username}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup. 
+2) Move the file from your downloaded location to C:\Users\\{your username}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup. 
 (Quick way to get to that location:  Launch Run window (Windows+R), type _shell:startup_, and press OK.)
 _This is so that each time you login to your computer, this will be running already._
 
