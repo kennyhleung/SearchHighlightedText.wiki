@@ -1,4 +1,5 @@
 **Context**
+
 I'm frequently looking up some text phrase (medical terminology) from PDF, class ppt, or webpage on Google.  This requires 6 steps: 1) highlight text, 2)Ctrl+C, 3) launch internet browser/click on already-opened internet browser, 4) click on address bar, 5) Ctrl+V, 6) press enter.
 
 To lessen the number of steps, created an app that runs in the system tray:
