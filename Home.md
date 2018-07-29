@@ -1,6 +1,6 @@
 **Context**
 
-I'm frequently looking up some text phrase (medical terminology) from PDF, class ppt, or webpage on Google.  This requires 6 steps: 1) highlight text, 2)Ctrl+C, 3) launch internet browser/click on already-opened internet browser, 4) click on address bar, 5) Ctrl+V, 6) press enter.
+I'm frequently looking up some text phrase (medical terminology) from PDF, class ppt, or webpage on Google.  This requires 6 steps: 1) highlight text, 2) Ctrl+C, 3) launch internet browser/click on already-opened internet browser, 4) click on address bar, 5) Ctrl+V, 6) press enter.
 
 To lessen the number of steps, created an app that runs in the system tray:
 ![](https://github.com/kennyhleung/SearchHighlightedText/blob/master/Wiki/appRunningInSystemTray.jpg?raw=true)
@@ -19,7 +19,7 @@ _This is so that each time you login to your computer, this will be running alre
 
 **Additional Notes**
 
-Opens a new tab each time.  That's okay for me.  When there's too many tabs, I just right click on a tab and press "Close other tabs" / "Close tabs to the right".
+Opens a new tab each time.  That's okay for me.  When there's too many tabs, I just right-click on a tab and press "Close other tabs" / "Close tabs to the right".
 
 I used Chrome as my internet browser.  Alt+D is the keyboard shortcut that move focus to the address bar (for quick search on existing tab), so Alt+C seemed to make most sense (; relates to Ctrl+C as well as Alt+C will also copy whatever text is highlighted to clipboard).
 
