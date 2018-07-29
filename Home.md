@@ -5,7 +5,7 @@ I'm frequently looking up some text phrase (medical terminology) from PDF, class
 To lessen the number of steps, created an app that runs in the system tray:
 ![](https://github.com/kennyhleung/SearchHighlightedText/blob/master/Wiki/appRunningInSystemTray.jpg?raw=true)
 
-The app monitors for keyboard shortcut **Alt+C**, which then copies whatever text is highlighted, launches a new browser tab, and googles it.
+The app monitors for keyboard shortcut **Alt+C**, which then copies whatever text is highlighted (to Windows' clipboard), launches a new browser tab, and googles it.
 So now the steps are: 1) highlight text, 2) Alt+C.
 
 **Setup**
@@ -20,6 +20,8 @@ _This is so that each time you login to your computer, this will be running alre
 **Additional Notes**
 
 Opens a new tab each time.  That's okay for me.  When there's too many tabs, I just right click on a tab and press "Close other tabs" / "Close tabs to the right".
+
+I used Chrome as my internet browser.  Alt+D is the keyboard shortcut that move focus to the address bar (for quick search on existing tab), so Alt+C seemed to make most sense (; relates to Ctrl+C as well as Alt+C will also copy whatever text is highlighted to clipboard).
 
 **Troubleshoot**
 * Some documents or webpages prevent you from copying.  i.e. if you cannot Ctrl+C/Ctrl+V some text from a PDF doc or webpage, then Alt+C won't work as well.
