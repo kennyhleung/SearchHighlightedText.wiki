@@ -9,13 +9,13 @@ The app monitors for keyboard shortcut **Ctrl+[** and **Ctrl+]** , which then co
 So now the steps are: 1) highlight text, 2) Ctrl+[ to search as text or Ctrl+] to search for images.
 
 Also, 
-Alt+A will insert an alpha character (α)
-Alt+B = β
-Alt+D = δ
-Alt+G = γ
-Ctrl+L = →
-Ctrl+; = ↓
-Ctrl+' = ↑
+* Alt+A will insert an alpha character (α)
+* Alt+B = β
+* Alt+D = δ
+* Alt+G = γ
+* Ctrl+L = →
+* Ctrl+; = ↓
+* Ctrl+' = ↑
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
