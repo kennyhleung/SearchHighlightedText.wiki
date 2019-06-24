@@ -13,9 +13,9 @@ Also,
 * Alt+B = β
 * Alt+D = δ
 * Alt+G = γ
-* Ctrl+L = →
-* Ctrl+; = ↓
-* Ctrl+' = ↑
+* Ctrl+L or Alt+RArrow = →
+* Ctrl+; or Alt+DownArrow = ↓
+* Ctrl+' or Alt+UpArrow = ↑
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
