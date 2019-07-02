@@ -32,5 +32,4 @@ Opens a new tab each time.  That's okay for me.  When there's too many tabs, I j
 
 
 **!!! Troubleshooting !!!**
-* With the Alt button down, no characters can be typed.  So let go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G. 
- Specifically, hold Alt, press the combo character (A, B, D, G), then let go of the Alt button FIRST before the combo character.
+* Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G.
