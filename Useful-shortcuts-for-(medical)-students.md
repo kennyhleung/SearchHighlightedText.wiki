@@ -18,6 +18,7 @@ Also,
 * Alt+B = β
 * Alt+D = δ
 * Alt+G = γ
+
 _Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G._
 
 **Setup**
