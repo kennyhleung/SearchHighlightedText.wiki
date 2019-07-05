@@ -11,14 +11,14 @@ So now the steps are: 1) highlight text, 2) Ctrl+; to search as text or Ctrl+' t
 Note: Ctrl+L is already built in to web browsers as keyboard shortcut to the address bar.
 
 Also, 
-* Ctrl+[ or Alt+UpArrow = ↑
+* Ctrl+[ or Alt+UpArrow will insert an up arrow character (↑)
 * Ctrl+] or Alt+RArrow = →
 * Ctrl+\ or Alt+DownArrow = ↓
-* Alt+A will insert an alpha character (α)
+* Alt+A = α
 * Alt+B = β
 * Alt+D = δ
 * Alt+G = γ
-
+_Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G._
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
@@ -32,7 +32,3 @@ _This is so that each time you login to your computer, this will be running alre
 **Additional Notes**
 
 Opens a new tab each time.  That's okay for me.  When there's too many tabs, I just right-click on a tab and press "Close other tabs" / "Close tabs to the right".
-
-
-**!!! Troubleshooting !!!**
-* Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G.
