@@ -5,17 +5,20 @@ I'm frequently looking up some text phrase (medical terminology) from a PDF, cla
 To lessen the number of steps, created an app that runs in the system tray:
 ![](https://github.com/kennyhleung/SearchHighlightedText/blob/master/Wiki/appRunningInSystemTray.jpg?raw=true)
 
-The app monitors for keyboard shortcut **Ctrl+[** and **Ctrl+]** , which then copies whatever text is highlighted (to Windows' clipboard), launches a new browser tab, and googles it.
-So now the steps are: 1) highlight text, 2) Ctrl+[ to search as text or Ctrl+] to search for images.
+The app monitors for keyboard shortcut **Ctrl+;** and **Ctrl+'** , which then copies whatever text is highlighted (to Windows' clipboard), launches a new browser tab, and googles it.
+So now the steps are: 1) highlight text, 2) Ctrl+; to search as text or Ctrl+' to search for images.
+
+Note: Ctrl+L is already built in to web browsers as keyboard shortcut to the address bar.
 
 Also, 
 * Alt+A will insert an alpha character (α)
 * Alt+B = β
 * Alt+D = δ
 * Alt+G = γ
-* Ctrl+L or Alt+RArrow = →
-* Ctrl+; or Alt+DownArrow = ↓
-* Ctrl+' or Alt+UpArrow = ↑
+* Ctrl+[ or Alt+UpArrow = ↑
+* Ctrl+] or Alt+RArrow = →
+* Ctrl+\ or Alt+DownArrow = ↓
+
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
