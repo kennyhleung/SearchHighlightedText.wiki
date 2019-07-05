@@ -11,13 +11,13 @@ So now the steps are: 1) highlight text, 2) Ctrl+; to search as text or Ctrl+' t
 Note: Ctrl+L is already built in to web browsers as keyboard shortcut to the address bar.
 
 Also, 
+* Ctrl+[ or Alt+UpArrow = ↑
+* Ctrl+] or Alt+RArrow = →
+* Ctrl+\ or Alt+DownArrow = ↓
 * Alt+A will insert an alpha character (α)
 * Alt+B = β
 * Alt+D = δ
 * Alt+G = γ
-* Ctrl+[ or Alt+UpArrow = ↑
-* Ctrl+] or Alt+RArrow = →
-* Ctrl+\ or Alt+DownArrow = ↓
 
 
 **Setup**
