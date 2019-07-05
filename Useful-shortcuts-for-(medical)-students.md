@@ -26,7 +26,7 @@ _Alt-combos is finicky. With the Alt button down, no characters can be typed.  T
 
 2) Move the file from your downloaded location to C:\Users\\{your username}\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup. 
 (Quick way to get to that location:  Launch Run window (Windows+R), type _shell:startup_, and press OK.)
-_This is so that each time you login to your computer, this will be running already._
+_This is so that each time you (re)start to your computer, this will be running already._
 
 3) Double-click on the exe to run it (this time).
 
