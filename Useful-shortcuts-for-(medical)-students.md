@@ -19,7 +19,10 @@ Also,
 * Alt+D = δ
 * Alt+G = γ
 
-_Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G._
+_Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G.  Also, if some app you are using has it mapped to something else, this won't work well at all.  _
+
+I've stopped using Alt to insert symbols, and moved to using to insert symbols.
+
 
 **Setup**
 1) Download the exe from [https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe](https://github.com/kennyhleung/SearchHighlightedText/raw/master/bin/Release/SearchHighlightedText.exe)
