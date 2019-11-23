@@ -21,7 +21,7 @@ Also,
 
 _Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G.  Also, if some app you are using has it mapped to something else, this won't work well at all._  
 
-I've stopped using Alt-combos to insert symbols, and moved to using [this](https://github.com/kennyhleung/InsertSymbols/wiki/Numpad-to-Insert-Symbols) to insert symbols. But you need to have a numpad for that.
+I've stopped using Alt-combos to insert symbols, and moved to using [this](https://github.com/kennyhleung/InsertSymbols/wiki/Numpad-to-Insert-Symbols) to insert symbols. But you need a numpad for that.
 
 
 **Setup**
