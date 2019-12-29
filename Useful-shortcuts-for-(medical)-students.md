@@ -21,7 +21,7 @@ Also,
 
 _Alt-combos is finicky. With the Alt button down, no characters are typed immediately and apps can override Alt-key combos. So instead, hold onto Alt and press the key twice, e.g. Alt+A+A then let go._  
 
-Here for using numpad [this](https://github.com/kennyhleung/InsertSymbols/wiki/Insert-symbols-using-numpad) to insert symbols. But needs an actual numpad.
+Click [here](https://github.com/kennyhleung/InsertSymbols/wiki/Insert-symbols-using-numpad) for using numpad to insert symbols. But needs an actual numpad.
 
 
 **Setup**
