@@ -19,9 +19,9 @@ Also,
 * Alt+D = δ
 * Alt+G = γ
 
-_Alt-combos is finicky. With the Alt button down, no characters can be typed.  Try letting go as soon as you press Alt+A, Alt+B, Alt+D, or Alt+G.  Also, if some app you are using has it mapped to something else, this won't work well at all._  
+_Alt-combos is finicky. With the Alt button down, no characters are typed immediately and apps can override Alt-key combos. So instead, hold onto Alt and press the key twice, e.g. Alt+A+A then let go._  
 
-I've stopped using Alt-combos to insert symbols, and moved to using [this](https://github.com/kennyhleung/InsertSymbols/wiki/Insert-symbols-using-numpad) to insert symbols. But you need a numpad for that.
+Here for using numpad [this](https://github.com/kennyhleung/InsertSymbols/wiki/Insert-symbols-using-numpad) to insert symbols. But needs an actual numpad.
 
 
 **Setup**
